@@ -5036,7 +5036,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         <infoLink id="5ac2-5041-f569-7077" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule" name="Independent Character"/>
         <infoLink id="6db3-4f63-d5a5-c16d" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
       <infoLink id="9488-8377-051c-5658" hidden="false" targetId="0f9e-49eb-ef06-bcd4" type="rule" name="Honorifics"/></infoLinks>
-      <selectionEntries><selectionEntry id="78d6-6094-6312-577d" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="1ad2-1c33-eb44-48a5" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="99cc-94a2-c11f-2ebb" type="max"/></constraints><infoLinks><infoLink id="4dd6-2887-8856-e0d4" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="17f9-b267-9f00-0287" name="Phobos Primaris with Camo Cloak" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2790-543f-42c3-953d" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0849-ae23-2aa3-268a" type="max"/></constraints><infoLinks><infoLink id="482a-d89d-fbbd-f3e9" hidden="false" targetId="5be3-19d1-e6e4-7fb8" type="profile" name="Phobos Primaris"/><infoLink id="cd61-a5d9-d2e2-994b" hidden="false" targetId="0d38-f544-7735-7185" type="profile" name="Camo Cloak"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="f013-c6de-8e95-56c2" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a3a3-f3d2-1c07-7b7d" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="25ef-cd92-e254-1769" type="max"/></constraints><infoLinks><infoLink id="cb9a-1255-50c9-c2b8" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="7feb-5cd6-f24b-9619" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="35d0-6ead-062a-e9de" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8445-833d-9109-8c77" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="179b-278b-6092-60cb" type="max"/></constraints><infoLinks><infoLink id="8edb-15f2-8cc0-0ebe" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
+      <selectionEntries><selectionEntry id="78d6-6094-6312-577d" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="1ad2-1c33-eb44-48a5" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="99cc-94a2-c11f-2ebb" type="max"/></constraints><infoLinks><infoLink id="4dd6-2887-8856-e0d4" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/><infoLink id="fce9-714b-45b5-0e8e" hidden="false" targetId="5876-04fe-74ea-d53d" type="profile" name="Primaris Captain"><modifiers><modifier type="set" field="hidden" value="true"><conditionGroups><conditionGroup type="or"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="432d-fd77-a66e-7549" type="atLeast"/><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f013-c6de-8e95-56c2" type="atLeast"/></conditions></conditionGroup></conditionGroups></modifier></modifiers></infoLink><infoLink id="4eed-3f0a-762a-79ed" hidden="true" targetId="61f4-2221-3354-fbf4" type="profile" name="Primaris Chapter Master"><modifiers><modifier type="set" field="hidden" value="false"><conditionGroups><conditionGroup type="and"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="432d-fd77-a66e-7549" type="atLeast"/><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f013-c6de-8e95-56c2" type="lessThan"/></conditions></conditionGroup></conditionGroups></modifier></modifiers></infoLink><infoLink id="cc1d-1799-fe5f-1237" hidden="true" targetId="bf0e-581c-3084-6da2" type="profile" name="Primaris Captain (Gravis)"><modifiers><modifier type="set" field="hidden" value="false"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f013-c6de-8e95-56c2" type="atLeast"/></conditions></modifier></modifiers></infoLink></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="17f9-b267-9f00-0287" name="Phobos Primaris with Camo Cloak" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2790-543f-42c3-953d" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0849-ae23-2aa3-268a" type="max"/></constraints><infoLinks><infoLink id="482a-d89d-fbbd-f3e9" hidden="false" targetId="5be3-19d1-e6e4-7fb8" type="profile" name="Phobos Primaris"/><infoLink id="cd61-a5d9-d2e2-994b" hidden="false" targetId="0d38-f544-7735-7185" type="profile" name="Camo Cloak"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="f013-c6de-8e95-56c2" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a3a3-f3d2-1c07-7b7d" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="25ef-cd92-e254-1769" type="max"/></constraints><infoLinks><infoLink id="cb9a-1255-50c9-c2b8" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="7feb-5cd6-f24b-9619" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="35d0-6ead-062a-e9de" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8445-833d-9109-8c77" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="179b-278b-6092-60cb" type="max"/></constraints><infoLinks><infoLink id="8edb-15f2-8cc0-0ebe" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
         <selectionEntryGroup id="4d13-216c-2e1c-6c29" name="Name" hidden="false" collective="false" import="true" defaultSelectionEntryId="0b24-bce1-f844-87e4">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a2a0-77ee-42ad-021b" type="min"/>
@@ -5079,7 +5079,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                             <condition field="selections" scope="0b24-bce1-f844-87e4" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="622b-834a-f8d4-b527" type="equalTo"/>
                           </conditions>
                         </modifier>
-                      </modifiers>
+                      <modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="78d6-6094-6312-577d" type="atLeast"/></conditions></modifier></modifiers>
                     </infoLink>
                   </infoLinks>
                   <entryLinks>
@@ -5144,7 +5144,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                                 <condition field="selections" scope="0b24-bce1-f844-87e4" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="432d-fd77-a66e-7549" type="equalTo"/>
                               </conditions>
                             </modifier>
-                          </modifiers>
+                          <modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="78d6-6094-6312-577d" type="atLeast"/></conditions></modifier></modifiers>
                         </infoLink>
                         <infoLink id="5acc-485f-5cb2-3010" hidden="false" targetId="b4c1-e1df-b875-92a6" type="rule" name="Bulky"/>
                         <infoLink id="505e-2eed-2236-addf" hidden="false" targetId="243a-b08c-3c8c-c363" type="rule" name="Deep Strike"/>
@@ -5281,7 +5281,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                                 <condition field="selections" scope="0b24-bce1-f844-87e4" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="432d-fd77-a66e-7549" type="equalTo"/>
                               </conditions>
                             </modifier>
-                          </modifiers>
+                          <modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="5d06-fec0-cdb5-f771" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="78d6-6094-6312-577d" type="atLeast"/></conditions></modifier></modifiers>
                         </infoLink>
                       </infoLinks>
                       <selectionEntries>
@@ -6306,7 +6306,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         <infoLink id="2c0f-db3d-a7db-e186" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule" name="Independent Character"/>
         <infoLink id="d172-6c50-fdb9-0354" hidden="false" targetId="894f-81b4-7aca-8eda" type="rule" name="Chapter Tactics"/>
       </infoLinks>
-      <selectionEntries><selectionEntry id="6293-a3e0-678b-9397" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2d51-a80e-6cce-8157" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="eed1-4c01-910a-6e49" type="max"/></constraints><infoLinks><infoLink id="40d9-6034-34b5-0139" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="2d6d-0f8b-598d-45ee" name="Phobos Primaris with Camo Cloak" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="1d60-4e76-c1f7-9eca" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="14d5-7d5b-e749-72d0" type="max"/></constraints><infoLinks><infoLink id="b946-6a7c-013b-262f" hidden="false" targetId="5be3-19d1-e6e4-7fb8" type="profile" name="Phobos Primaris"/><infoLink id="cbe0-0b5a-3b9e-e78b" hidden="false" targetId="0d38-f544-7735-7185" type="profile" name="Camo Cloak"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="8523-f95a-6dac-280d" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="03ea-b7cd-44ef-7a3f" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="05ec-9942-c149-892b" type="max"/></constraints><infoLinks><infoLink id="3251-cdf0-2f35-9f57" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="68a0-25a9-5be6-ecd2" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="a42a-dd59-65cf-aa2d" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="28ec-b520-8daa-7151" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="7348-0621-41d9-908f" type="max"/></constraints><infoLinks><infoLink id="10e8-5c42-876a-d8f5" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
+      <selectionEntries><selectionEntry id="6293-a3e0-678b-9397" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2d51-a80e-6cce-8157" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="eed1-4c01-910a-6e49" type="max"/></constraints><infoLinks><infoLink id="40d9-6034-34b5-0139" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/><infoLink id="0ee1-ceb9-cd4a-0f8a" hidden="false" targetId="a52a-e5a8-2b7e-579e" type="profile" name="Primaris Librarian"></infoLink></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="2d6d-0f8b-598d-45ee" name="Phobos Primaris with Camo Cloak" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="1d60-4e76-c1f7-9eca" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="14d5-7d5b-e749-72d0" type="max"/></constraints><infoLinks><infoLink id="b946-6a7c-013b-262f" hidden="false" targetId="5be3-19d1-e6e4-7fb8" type="profile" name="Phobos Primaris"/><infoLink id="cbe0-0b5a-3b9e-e78b" hidden="false" targetId="0d38-f544-7735-7185" type="profile" name="Camo Cloak"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="8523-f95a-6dac-280d" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="03ea-b7cd-44ef-7a3f" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="05ec-9942-c149-892b" type="max"/></constraints><infoLinks><infoLink id="3251-cdf0-2f35-9f57" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="68a0-25a9-5be6-ecd2" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="a42a-dd59-65cf-aa2d" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="28ec-b520-8daa-7151" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="7348-0621-41d9-908f" type="max"/></constraints><infoLinks><infoLink id="10e8-5c42-876a-d8f5" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
         <selectionEntryGroup id="05e3-00c3-b331-e611" name="Armor" hidden="false" collective="false" import="true" defaultSelectionEntryId="3539-d3a6-014a-31cc">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0b16-483d-a7ac-d86c" type="min"/>
@@ -6315,7 +6315,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
           <selectionEntries>
             <selectionEntry id="3539-d3a6-014a-31cc" name="Librarius Armour" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
-                <infoLink id="6a10-6cdf-7e39-7a36" hidden="false" targetId="f62f-4fb3-d223-7d7e" type="profile" name="Librarian"/>
+                <infoLink id="6a10-6cdf-7e39-7a36" hidden="false" targetId="f62f-4fb3-d223-7d7e" type="profile" name="Librarian"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="92b9-4dc8-b68a-fb85" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6293-a3e0-678b-9397" type="atLeast"/></conditions></modifier></modifiers></infoLink>
               </infoLinks>
               <selectionEntryGroups>
                 <selectionEntryGroup id="b536-5751-c149-efc2" name="Bolt Pistol Hand" hidden="false" collective="false" import="true" defaultSelectionEntryId="aa23-b571-43d0-41ee">
@@ -6413,7 +6413,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                 <infoLink id="0ca8-ba22-6bed-b09f" hidden="false" targetId="f62f-4fb3-d223-7d7e" type="profile" name="Librarian">
                   <modifiers>
                     <modifier type="set" field="b215fe72-dbce-4ad6-89ec-c4bb3962c39d" value="2+/5++"/>
-                  </modifiers>
+                  <modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="92b9-4dc8-b68a-fb85" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6293-a3e0-678b-9397" type="atLeast"/></conditions></modifier></modifiers>
                 </infoLink>
               </infoLinks>
               <selectionEntryGroups>
@@ -6600,7 +6600,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         <infoLink id="b39a-77e8-2666-1c10" hidden="false" targetId="6fc0-ebe5-6c64-7c9f" type="rule" name="Zealot"/>
         <infoLink id="7084-163e-bc69-3d34" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule" name="Independent Character"/>
       </infoLinks>
-      <selectionEntries><selectionEntry id="e137-5a5b-c7fb-acb7" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="ec0c-1b2c-56cf-6c90" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0f28-2a1b-34a1-9d79" type="max"/></constraints><infoLinks><infoLink id="9568-93ec-d3d2-821b" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="45b3-e814-e3fc-f3fa" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a631-2769-eb07-50f7" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="3d7f-4696-948e-8977" type="max"/></constraints><infoLinks><infoLink id="fcc6-f4ce-dc5d-f264" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="c3a6-fd56-5bc1-1cdf" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="50ab-6732-09fd-5b4c" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="bc03-7f28-3079-07df" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="843f-8f9b-7086-a580" type="max"/></constraints><infoLinks><infoLink id="fbc6-b8fb-1311-ecbd" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
+      <selectionEntries><selectionEntry id="e137-5a5b-c7fb-acb7" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="ec0c-1b2c-56cf-6c90" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0f28-2a1b-34a1-9d79" type="max"/></constraints><infoLinks><infoLink id="9568-93ec-d3d2-821b" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/><infoLink id="5a16-58a5-fea1-9869" hidden="false" targetId="4ae8-fd2f-7285-877d" type="profile" name="Primaris Chaplain"></infoLink></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="45b3-e814-e3fc-f3fa" name="Gravis Armor and Heavy Bolt Rifle (Primaris, replaces Bolt Pistol)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a631-2769-eb07-50f7" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="3d7f-4696-948e-8977" type="max"/></constraints><infoLinks><infoLink id="fcc6-f4ce-dc5d-f264" hidden="false" targetId="8b67-b028-72e8-5abe" type="profile" name="Gravis Armor"/><infoLink id="c3a6-fd56-5bc1-1cdf" hidden="false" targetId="b955-64db-870c-57df" type="profile" name="Heavy Bolt Rifle"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="50ab-6732-09fd-5b4c" name="Boltstorm Gauntlet (Primaris, replaces Heavy Bolt Rifle)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="bc03-7f28-3079-07df" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="843f-8f9b-7086-a580" type="max"/></constraints><infoLinks><infoLink id="fbc6-b8fb-1311-ecbd" hidden="false" targetId="a358-5984-daf6-bde2" type="profile" name="Boltstorm Gauntlet"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry></selectionEntries><selectionEntryGroups>
         <selectionEntryGroup id="adc2-1ca9-fac2-cccf" name="Armor" hidden="false" collective="false" import="true" defaultSelectionEntryId="dcb0-67a7-abd1-15d1">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="5438-2abe-0606-a04d" type="min"/>
@@ -6625,7 +6625,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                 <infoLink id="c87c-9d4a-38e2-646e" hidden="false" targetId="60be-7fe2-bce6-22f3" type="profile" name="Chaplain">
                   <modifiers>
                     <modifier type="set" field="b215fe72-dbce-4ad6-89ec-c4bb3962c39d" value="2+/4++"/>
-                  </modifiers>
+                  <modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="f8b2-45c8-889e-00d3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e137-5a5b-c7fb-acb7" type="atLeast"/></conditions></modifier></modifiers>
                 </infoLink>
               </infoLinks>
               <selectionEntryGroups>
@@ -6737,7 +6737,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
                 <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a566-8762-ed41-f8f3" type="min"/>
               </constraints>
               <infoLinks>
-                <infoLink id="ebb8-b88b-78ea-2e63" hidden="false" targetId="60be-7fe2-bce6-22f3" type="profile" name="Chaplain"/>
+                <infoLink id="ebb8-b88b-78ea-2e63" hidden="false" targetId="60be-7fe2-bce6-22f3" type="profile" name="Chaplain"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="f8b2-45c8-889e-00d3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e137-5a5b-c7fb-acb7" type="atLeast"/></conditions></modifier></modifiers></infoLink>
               </infoLinks>
               <selectionEntryGroups>
                 <selectionEntryGroup id="ffa7-524d-8730-2ed1" name="Bolt Pistol Hand" hidden="false" collective="false" import="true" defaultSelectionEntryId="2811-fa2e-c532-733e">
@@ -14324,7 +14324,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <cost name="pts" typeId="points" value="50"/>
           </costs>
         </selectionEntry>
-      </selectionEntries>
+      <selectionEntry id="b3ce-968b-0e5e-bee6" name="Primaris (per model)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="fde6-ddf5-3a05-88af" type="min"/><constraint field="selections" scope="parent" value="10" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="f0f7-024f-7482-3c0d" type="max"/></constraints><infoLinks><infoLink id="408e-82bd-621d-83dd" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/><infoLink id="b8f6-6796-7ac5-3064" hidden="false" targetId="d1fd-f0be-65b5-f056" type="profile" name="Primaris Space Marine"/><infoLink id="8190-9db6-6427-b037" hidden="false" targetId="605f-90e5-56a5-f4cd" type="profile" name="Primaris Space Marine Sergeant"/></infoLinks><costs><cost name="pts" typeId="points" value="5"/></costs></selectionEntry></selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="3b37-296d-31b7-5abe" name="Dedicated Transport" hidden="false" collective="false" import="true">
           <modifiers>
@@ -14597,7 +14597,7 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="0b12-4e2f-5131-f6ba" type="max"/>
           </constraints>
         </entryLink>
-      </entryLinks>
+      <entryLink id="5825-8615-e8b6-ac05" hidden="false" collective="false" import="true" targetId="d452-30a8-55f8-b0de" type="selectionEntryGroup" name="Primaris Weapons"/></entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -28571,7 +28571,7 @@ for 30 Points.
  A Lieutenant with Terminator armor may replace his Power Sword with a Relic Blade for 10 Points.
  A Lieutenant with Terminator armor may only take items form Terminator Weapons, Space
 Marine Standards and Special Issue Wargear lists.</description></rule></rules><infoLinks><infoLink id="2f3d-56f7-806b-c17d" hidden="false" targetId="894f-81b4-7aca-8eda" type="rule" name="Chapter Tactics"/><infoLink id="e034-2dab-4ad9-23fd" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/></infoLinks>
-      <selectionEntries><selectionEntry id="dd0f-5ec2-30b2-b0f3" name="Lieutenant" hidden="false" collective="false" import="true" type="model"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8317-4eb9-15e5-5cdb" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="cea8-19a1-d3f8-753a" type="max"/></constraints><infoLinks><infoLink id="1155-9613-4e50-f824" hidden="false" targetId="1b2c-9ef8-b0b7-7939" type="profile" name="Lieutenant"/><infoLink id="f17c-8573-2385-21c7" hidden="false" targetId="c6b3-9ebc-9ead-59f1" type="profile" name="Bolt Pistol"/><infoLink id="f498-6a9e-a319-f4d5" hidden="false" targetId="a53c-212e-5816-cea5" type="profile" name="Chainsword"/><infoLink id="0297-abc2-f587-5013" hidden="false" targetId="02d7-0eca-5e64-266a" type="profile" name="Krak Grenades"/><infoLink id="a37d-e3cb-e280-ae52" hidden="false" targetId="d4d5-6fca-db33-64b7" type="profile" name="Frag Grenades"/></infoLinks><costs><cost name="pts" typeId="points" value="0"/></costs></selectionEntry><selectionEntry id="1b55-6132-2bbb-5e70" name="Artificer Armor" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="414e-ccc5-1b04-53c8" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="de48-a8dd-9369-38d9" type="max"/></constraints><infoLinks><infoLink id="e5dd-4375-89e2-7f52" hidden="false" targetId="43b5-e1a1-2660-1b32" type="profile" name="Artificer Armor"/></infoLinks><costs><cost name="pts" typeId="points" value="20"/></costs></selectionEntry><selectionEntry id="90a6-ed10-7e8b-7f9d" name="Storm Shield" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="01dd-73a4-b5ea-2a2c" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="531c-ad9e-4a85-1e38" type="max"/></constraints><infoLinks><infoLink id="8bd6-dd5b-ba27-1615" hidden="false" targetId="d1d7-06a9-ef45-864b" type="profile" name="Storm Shield"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="237a-577d-989c-7e7c" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="64b6-1aa5-650d-2488" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="66ea-9ac5-b34f-825e" type="max"/></constraints><infoLinks><infoLink id="a2d1-c6bb-9c5b-b0f3" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="4ee3-76c1-582a-05c8" name="Grav Chutes" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="386d-6352-f0df-e3fb" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="974f-a5a0-85a6-8691" type="max"/></constraints><infoLinks><infoLink id="fd0f-2201-a33f-f423" hidden="false" targetId="97bc-a414-feb8-c211" type="profile" name="Grav Chutes"/></infoLinks><costs><cost name="pts" typeId="points" value="5"/></costs></selectionEntry></selectionEntries>
+      <selectionEntries><selectionEntry id="dd0f-5ec2-30b2-b0f3" name="Lieutenant" hidden="false" collective="false" import="true" type="model"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8317-4eb9-15e5-5cdb" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="cea8-19a1-d3f8-753a" type="max"/></constraints><infoLinks><infoLink id="1155-9613-4e50-f824" hidden="false" targetId="1b2c-9ef8-b0b7-7939" type="profile" name="Lieutenant"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="24a6-f69d-871e-425e" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="237a-577d-989c-7e7c" type="atLeast"/></conditions></modifier></modifiers></infoLink><infoLink id="f17c-8573-2385-21c7" hidden="false" targetId="c6b3-9ebc-9ead-59f1" type="profile" name="Bolt Pistol"/><infoLink id="f498-6a9e-a319-f4d5" hidden="false" targetId="a53c-212e-5816-cea5" type="profile" name="Chainsword"/><infoLink id="0297-abc2-f587-5013" hidden="false" targetId="02d7-0eca-5e64-266a" type="profile" name="Krak Grenades"/><infoLink id="a37d-e3cb-e280-ae52" hidden="false" targetId="d4d5-6fca-db33-64b7" type="profile" name="Frag Grenades"/></infoLinks><costs><cost name="pts" typeId="points" value="0"/></costs></selectionEntry><selectionEntry id="1b55-6132-2bbb-5e70" name="Artificer Armor" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="414e-ccc5-1b04-53c8" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="de48-a8dd-9369-38d9" type="max"/></constraints><infoLinks><infoLink id="e5dd-4375-89e2-7f52" hidden="false" targetId="43b5-e1a1-2660-1b32" type="profile" name="Artificer Armor"/></infoLinks><costs><cost name="pts" typeId="points" value="20"/></costs></selectionEntry><selectionEntry id="90a6-ed10-7e8b-7f9d" name="Storm Shield" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="01dd-73a4-b5ea-2a2c" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="531c-ad9e-4a85-1e38" type="max"/></constraints><infoLinks><infoLink id="8bd6-dd5b-ba27-1615" hidden="false" targetId="d1d7-06a9-ef45-864b" type="profile" name="Storm Shield"/></infoLinks><costs><cost name="pts" typeId="points" value="15"/></costs></selectionEntry><selectionEntry id="237a-577d-989c-7e7c" name="Primaris" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="64b6-1aa5-650d-2488" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="66ea-9ac5-b34f-825e" type="max"/></constraints><infoLinks><infoLink id="a2d1-c6bb-9c5b-b0f3" hidden="false" targetId="2375-525c-2d60-1100" type="profile" name="Primaris"/><infoLink id="de23-3e7f-b3c0-0a9c" hidden="false" targetId="39da-b5b4-9ba9-f1f7" type="profile" name="Primaris Lieutenant"></infoLink></infoLinks><costs><cost name="pts" typeId="points" value="10"/></costs></selectionEntry><selectionEntry id="4ee3-76c1-582a-05c8" name="Grav Chutes" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="386d-6352-f0df-e3fb" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="974f-a5a0-85a6-8691" type="max"/></constraints><infoLinks><infoLink id="fd0f-2201-a33f-f423" hidden="false" targetId="97bc-a414-feb8-c211" type="profile" name="Grav Chutes"/></infoLinks><costs><cost name="pts" typeId="points" value="5"/></costs></selectionEntry></selectionEntries>
       <entryLinks><entryLink id="5515-e284-03ff-e808" name="HQ" hidden="false" collective="false" import="true" targetId="29e5-eb99-563b-681b" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="da16-abc7-bccd-e057" value="4">
@@ -35348,7 +35348,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="51bf-38bf-b73a-8d34" name="Heavy Intercessor" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line, Heavy)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">6”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35364,7 +35364,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="69a8-ba8f-f1e8-1bae" name="Heavy Intercessor Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line, Heavy, Character)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">6”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35598,7 +35598,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="115e-d987-0414-b4f7" name="Veteran Intercessor" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35614,7 +35614,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="1a8a-bb96-2bf8-0575" name="Veteran Intercessor Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line, Character)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35640,7 +35640,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="04bb-7468-ed5b-43f2" name="Primaris Veteran" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35656,7 +35656,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="57d4-ea22-0a05-bdb9" name="Primaris Veteran Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35978,7 +35978,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="2319-c89a-abbe-82aa" name="Saturnine Terminator" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Heavy)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">5”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -35994,7 +35994,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="e605-40e0-7c46-ac0b" name="Saturnine Terminator Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Heavy, Character)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">5”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -36010,7 +36010,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="dd7d-7b5a-4497-3045" name="Assault Intercessor" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -36026,7 +36026,7 @@ Note that Bike Squads count as being at full strength when they have eight Space
     </profile>
     <profile id="ea43-18c7-f451-cf0b" name="Assault Intercessor Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
       <characteristics>
-        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">-</characteristic>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Line, Character)</characteristic>
         <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
         <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
         <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
@@ -37392,6 +37392,134 @@ Note that Bike Squads count as being at full strength when they have eight Space
     <profile id="ee17-0f4a-bbcd-59f3" name="Blackout" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Wargear Item">
       <characteristics>
         <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Shrike’s Heavy Bolt Pistol but is AP 3 and can be used as Pistol 2 in the Shooting Phase.</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="5876-04fe-74ea-d53d" name="Primaris Captain" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">6</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">5</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">5</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">5</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">4</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">10</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">4+</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="bf0e-581c-3084-6da2" name="Primaris Captain (Gravis)" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Heavy, Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">6”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">6</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">5</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">5</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">6</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">5</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">4</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">10</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">4+</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="61f4-2221-3354-fbf4" name="Primaris Chapter Master" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">6</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">5</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">6</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">5</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">5</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">10</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">4+</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="39da-b5b4-9ba9-f1f7" name="Primaris Lieutenant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">5</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">5</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">4</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">9</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="4ae8-fd2f-7285-877d" name="Primaris Chaplain" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">5</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">4</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">10</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">4+</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="a52a-e5a8-2b7e-579e" name="Primaris Librarian" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">7”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">5</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">4</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">2</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">10</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="d1fd-f0be-65b5-f056" name="Primaris Space Marine" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">6”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">2</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">2</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">8</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="605f-90e5-56a5-f4cd" name="Primaris Space Marine Sergeant" hidden="false" typeId="f732dbce-6151-4576-8ad9-29ced2beab84" typeName="HH Unit">
+      <characteristics>
+        <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+        <characteristic name="M" typeId="2b8c0ad1-2061-47f2-9b69-c376bcade842">6”</characteristic>
+        <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">4</characteristic>
+        <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">4</characteristic>
+        <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">4</characteristic>
+        <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">4</characteristic>
+        <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">3</characteristic>
+        <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+        <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">2</characteristic>
+        <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">8</characteristic>
+        <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">3+</characteristic>
+        <characteristic name="Invul" typeId="35820dee-4781-4d82-b6f3-0e6a10239f19">-</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
